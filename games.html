@@ -30,22 +30,6 @@
       overflow-x: hidden;
     }
 
-    body::after {
-      content: "";
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background: linear-gradient(
-        rgba(18, 16, 16, 0) 50%, 
-        rgba(0, 0, 0, 0.25) 50%
-      );
-      background-size: 100% 4px;
-      pointer-events: none;
-      z-index: 9999;
-    }
-
     header {
       background: rgba(7, 7, 10, 0.96);
       border-bottom: 2px solid var(--neon-blue);
@@ -341,13 +325,13 @@
         <button class="filter-btn active" data-filter="all">All Consoles</button>
         <button class="filter-btn" data-filter="nes">NES</button>
         <button class="filter-btn" data-filter="snes">SNES</button>
-        <button class="filter-btn" data-filter="n64">Nintendo 64</button>
+        <button class="filter-btn" data-filter="n64">N64</button>
         <button class="filter-btn" data-filter="gamecube">GameCube</button>
-        <button class="filter-btn" data-filter="wii">Nintendo Wii</button>
+        <button class="filter-btn" data-filter="wii">Wii</button>
         <button class="filter-btn" data-filter="ps1">PlayStation 1</button>
         <button class="filter-btn" data-filter="ps2">PlayStation 2</button>
         <button class="filter-btn" data-filter="genesis">Sega Genesis</button>
-        <button class="filter-btn" data-filter="xbox">Original Xbox</button>
+        <button class="filter-btn" data-filter="xbox">Xbox</button>
         <button class="filter-btn" data-filter="xbox360">Xbox 360</button>
       </div>
     </div>
@@ -454,7 +438,7 @@
     ]
   },
   "n64": {
-    "label": "Nintendo 64",
+    "label": "N64",
     "games": [
       "007 GoldenEye",
       "Castlevania",
@@ -522,7 +506,7 @@
     ]
   },
   "wii": {
-    "label": "Nintendo Wii",
+    "label": "Wii",
     "games": [
       "AMF Bowling World Lanes",
       "Call of Duty Black Ops",
@@ -636,7 +620,7 @@
     ]
   },
   "xbox": {
-    "label": "Original Xbox",
+    "label": "Xbox",
     "games": [
       "Halo 2",
       "Halo: Combat Evolved",
