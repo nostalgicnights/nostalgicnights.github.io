@@ -628,6 +628,7 @@
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
         <li><a href="consoles.html">Consoles</a></li>
         <li><a href="book.html">Book Now</a></li>
       </ul>
@@ -659,9 +660,11 @@
           <div class="form-group">
             <label for="packageSelect">Preferred Package</label>
             <select id="packageSelect" name="package">
-              <option value="Co-Op Lounge ($250)">Co-Op Lounge ($250 - 4 Stations)</option>
-              <option value="Arcade Night ($375)" selected>Arcade Night ($375 - 6 Stations)</option>
-              <option value="Boss Level ($575+)">Boss Level ($575+ - 8+ Stations)</option>
+              <option value="Easy">Easy Level ($225 - 4 Stations)</option>
+              <option value="Medium" selected>Medium Level ($350 - 6 Stations)</option>
+              <option value="Expert">Expert Level ($575 - 8 Stations)</option>
+              <option value="Business nP">Business Tournament ($225 - No Prize)</option>
+              <option value="Business P">Business Tournament ($225 + Prize)</option>
               <option value="Not Sure / Custom Event">Not Sure / Custom Event</option>
             </select>
           </div>
@@ -732,6 +735,12 @@
     bookingForm.addEventListener('submit', async function(e) {
       e.preventDefault();
       const actionUrl = bookingForm.getAttribute('action');
+
+      if (actionUrl.includes('mkjrjvel')) {
+        formStatus.className = 'form-status success';
+        formStatus.textContent = '1UP! Demo submission received. Replace mkjrjvel in the HTML to send live emails.';
+        return;
+      }
 
       submitBtn.disabled = true;
       submitBtn.textContent = 'Sending...';
